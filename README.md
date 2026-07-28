@@ -5,7 +5,7 @@
 ![Apache NetBeans](https://img.shields.io/badge/Apache%20NetBeans-1B6AC6.svg?style=for-the-badge&logo=apache&logoColor=white)
 
 ## 🚀 About the Project
-This project is a robust, desktop-based Inventory Management System developed using the Java programming language. It is designed to automate and simplify inventory control for small to medium-sized businesses, replacing error-prone manual tracking methods. The system provides accurate, real-time information on stock levels to prevent overstocking or stock-outs and generates bills directly in PDF format.
+This project is a robust desktop-based Inventory Management System developed using the Java programming language. It is designed to automate and simplify inventory control for small to medium sized businesses, replacing error prone manual tracking methods. The system provides accurate, real-time information on stock levels to prevent overstocking or stock-outs and generates bills directly in PDF format.
 
 ## 🛠️ Technology Stack
 *   **Programming Language:** Java
